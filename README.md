@@ -1,6 +1,8 @@
 # Balkan Wildfire Calendar
 ### Harmonization of NASA MODIS and VIIRS Thermal Hot Spots (2000–2026)
 
+> 🏆 **2nd Place — NASA International Space Apps Challenge Burgas (2026)** (Team *Cool Guys*, PPMG "Acad. Nikola Obreshkov" – Burgas)
+
 **Live Web Application**: [https://harmonization-of-modis-and-viirs-hot-spots-production.up.railway.app](https://harmonization-of-modis-and-viirs-hot-spots-production.up.railway.app)
 
 The **Balkan Wildfire Calendar** is an interactive 3D geospatial analytics platform designed to visualize, filter, and analyze 26 years of wildfire activity across Southeastern Europe. 
